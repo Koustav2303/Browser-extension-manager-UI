@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png?v=2">
+  <title>Frontend Mentor | Browser extensions manager UI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <header class="topbar">
+      <div class="logo">
+        <img src="./assets/images/logo.svg" alt="Extensions Manager Logo">
+      </div>
+      <button id="theme-toggle" class="icon-btn" aria-label="Toggle Color Theme">
+        <img src="./assets/images/icon-sun.svg" alt="Switch to light theme" id="theme-icon">
+      </button>
+    </header>
+
+    <main>
+      <div class="header-controls">
+        <h1>Extensions List</h1>
+        <div class="filters" role="group" aria-label="Filter extensions">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="active">Active</button>
+          <button class="filter-btn" data-filter="inactive">Inactive</button>
+        </div>
+      </div>
+
+      <div class="grid" id="extensions-grid"></div>
+    </main>
+  </div>
+
+  <div class="modal-overlay" id="delete-modal">
+    <div class="modal-content">
+      <h3>Remove Extension?</h3>
+      <p>Are you sure you want to remove <strong id="modal-ext-name">this extension</strong>? This action cannot be undone.</p>
+      <div class="modal-actions">
+        <button class="modal-btn cancel" id="cancel-remove">Cancel</button>
+        <button class="modal-btn danger" id="confirm-remove">Remove</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
